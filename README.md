@@ -164,21 +164,31 @@ python -m streamlit run app.py
 
 ## Screenshots
 
+## Screenshots
+
 ### App Home Page
+
+The home page provides two prediction modes: built-in sample digit testing and custom image upload.
 
 ![App Home](screenshots/app_home.png)
 
 ### Built-in Sample Prediction
 
+This mode allows users to test the trained model using digit samples from the Scikit-learn digits dataset.
+
 ![Sample Prediction](screenshots/sample_prediction.png)
-
-### Uploaded Image Prediction
-
-![Upload Prediction](screenshots/upload_prediction.png)
 
 ### Image Preprocessing Result
 
+The uploaded image is automatically detected, cropped, centered, resized to 8x8 pixels, and prepared for model prediction.
+
 ![Preprocessing Result](screenshots/preprocessing_result.png)
+
+### Final Uploaded Prediction Result
+
+After preprocessing, the model predicts the uploaded handwritten digit and displays the prediction confidence.
+
+![Upload Prediction](screenshots/upload_prediction.png)
 
 ## Important Note
 
